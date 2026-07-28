@@ -11,6 +11,8 @@ from app.services.user_service import (
     create_new_user,
     list_users
 )
+from app.core.security import get_current_user
+from app.models.user import User
 
 
 router = APIRouter(
@@ -41,6 +43,7 @@ def create_user(
 )
 def get_all_users(
     db: Session = Depends(get_db)
+    , current_user: User = Depends(get_current_user)
 ):
 
     return list_users(db)

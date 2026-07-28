@@ -9,6 +9,8 @@ class Settings(BaseSettings):
     DATABASE_URL: str
 
     GEMINI_API_KEY: str = ""
+    SECRET_KEY: str = "change_this_later"
+    FRONTEND_ORIGINS: str = "http://localhost:5173"
 
     model_config = SettingsConfigDict(
         env_file=".env",

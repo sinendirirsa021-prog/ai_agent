@@ -1,0 +1,2 @@
+# Install alongside requirements.txt to enable the MCP endpoint.
+mcp>=1.0.0
